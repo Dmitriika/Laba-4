@@ -39,3 +39,6 @@ def run_benchmark():
                     total_time += time.perf_counter() - start
                 avg_ms = (total_time / BENCHMARK_REPEATS) * 1000
                 print(f"{dataset_name},{size},{algo_name},{avg_ms:.3f}")
+
+if __name__ == "__main__":
+    run_benchmark()
